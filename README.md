@@ -4,7 +4,7 @@ A restaurant booking web application. Guests find a restaurant, book a table, in
 
 I built this project during **EPAM IT Marathon 6.0**.
 
-**Live demo:** https://d2js4d9qmfl4c8.cloudfront.net/
+**Video demo:** [https://youtu.be/2thlwtT5eV4](https://youtu.be/2thlwtT5eV4)
 
 ![Angular](https://img.shields.io/badge/Angular-22-DD0031?logo=angular&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
